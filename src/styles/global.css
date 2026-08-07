@@ -108,6 +108,10 @@ body {
   }
 }
 
+@view-transition {
+   navigation: auto;
+}
+
 main {
   display: block!important;
 }
@@ -162,6 +166,15 @@ p:has(img) {
 article h2:first-of-type {
   margin: 0.6em 0 0 0;
   padding-top: 1px!important;
+}
+
+.floatingchat-container-wrap, .floatingchat-donate-button { 
+  left:unset!important;
+  right: 16px!important; 
+}
+.floating-chat-kofi-popup-iframe , .kfds-lyt-row-f-start{
+  left:unset!important;
+  right: 16px!important;
 }
 
 h3 {
@@ -391,7 +404,16 @@ td {
   border-radius: 20px;
 
   background-color: #8bc6ec;
-  background-image: linear-gradient(135deg,#007dd7 0%,#6661ff 100%);
+  /* background-image: linear-gradient(135deg,#007dd7 0%,#6661ff 100%); */
+  background-image: linear-gradient(195deg, #6661ff 0%, #da5cca 100%);
+  transition: 0.5s;
+}
+
+.button:hover {
+  /* filter: drop-shadow(1px 2px 2px grey); */
+  /* background-image: linear-gradient(195deg, #6661ff 0%, #f583e6 100%); */
+  /* filter: hue-rotate(334deg); */
+  filter: drop-shadow(0px 8px 4px #bfbfbf);
   transition: 0.5s;
 }
 
@@ -401,7 +423,8 @@ td {
 }
 
 .home-copy button:hover {
-  text-decoration: 
+  /* filter: drop-shadow(1px 2px 2px grey); */
+  transition: 0.5s;
 }
 
 .button a:hover {
