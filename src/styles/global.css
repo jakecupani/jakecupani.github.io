@@ -1,16 +1,3 @@
-/* :root {
-  --background-body: #fff;
-  --text-main: #36393b;
-  --text-secondary: #6b6f72;
-  --primary-color: #5f7fff;
-  --font-family-serif: Merriweather, serif;
-  --font-family-sans: "Fira Sans", sans-serif;
-  --img-hover: rgb(234, 234, 234);
-  --emp-hover: #003d7d;
-  --filter: whitesmoke;
-  --background-image: url('../public/assets/wave-haikei.svg');
-} */
-
 :root {
   --background-body: #fff;
   --text-main: #333333;
@@ -18,33 +5,32 @@
   --primary-color: #5f7fff;
   --img-hover: #ebebeb;
   --emp-hover: #1f27c1;
-
   --filter: whitesmoke;
-  --background-image: url('/assets/wave-haikei.svg');
-  --background-image-2: url('/assets/wave-haikei-2.svg');
-  --background-image-3: url('/assets/wave-haikei-3.svg');
   --font-family-serif: Merriweather, serif;
   --font-family-sans: "Fira Sans", sans-serif;
-  --bg-img-size: 101;
+  
+  /* Light Mode Wave Colors */
+  --wave-1: #deddff;
+  --wave-2: #babdff;
+  --wave-3: #929dff;
+  --wave-4: var(--primary-color); 
 }
-
 
 :root.theme-dark {
   --background-body: #202122;
   --text-main: #fff;
   --text-secondary: #ccc;
-  /* --primary-color: rgb(62, 175, 213); */
   --primary-color: #2B6BC6;
   --img-hover: #333333;
   --emp-hover: rgb(118, 212, 244);
   --filter: #36393b;
-  --bg-img-size: 101;
-  --background-image: url('/assets/wave-haikei-dark.svg');
-  --background-image-2: url('/assets/wave-haikei-dark-2.svg');
-  --background-image-3: url('/assets/wave-haikei-dark-3.svg');
+  
+  /* Dark Mode Wave Colors (Adjusted to blend with #202122) */
+  --wave-1: #2a2d35;
+  --wave-2: #323746;
+  --wave-3: #3b4259;
+  --wave-4: var(--primary-color);
 }
-
-
 
 *,
 *:before,
@@ -59,424 +45,51 @@ body {
   line-height: 1.6;
   background-color: var(--background-body);
   color: var(--text-main);
-  background-image: var(--background-image);
-  background-position: bottom;
-  background-repeat: no-repeat;
-  background-size: 101%;
   transition: 0.5s;
+  /* Note: Removed the old static background-image properties here */
 }
 
-@media only screen and (max-width: 1120px) {
-  body {
-    background-size: 200%;
-  }
-}
-
-@media only screen and (max-width: 900px) {
-  body {
-    background-size: 220%;
-  }
-}
-
-@media only screen and (max-width: 800px) {
-  body {
-    background-size: 240%;
-  }
-}
-
-@media only screen and (max-width: 700px) {
-  body {
-    background-size: 250%;
-  }
-}
-
-@media only screen and (max-width: 600px) {
-  body {
-    background-size: 300%;
-  }
-}
-
-@media only screen and (max-width: 500px) {
-  body {
-    background-size: 350%;
-  }
-}
-
-@media only screen and (max-width: 400px) {
-  body {
-    background-size: 500%;
-  }
-}
-
-@view-transition {
-   navigation: auto;
-}
-
-main {
-  display: block!important;
-}
-
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
-  font-family: var(--font-family-sans);
-  font-weight: 700;
-  line-height: 1.2;
-  margin: 0 0 0.5em 0;
-}
-
-h1 {
-  font-family: var(--font-family-serif);
-  font-size: 2.5em;
-  /* margin: 0 0 1em 0; */
-}
-
-
-
-h2 {
-  margin: 1.6em 0 0 0;
-  font-size: 2em;
-}
-
-article h2 {
-  margin: 2.2em 0 0 0;
-}
-
-article p img, figure img {
-  border-radius: 20px;
-  padding: 20px;
-  box-shadow: rgba(0, 0, 0, 0.05) 0px 6px 24px 0px, rgba(0, 0, 0, 0.08) 0px 0px 0px 1px;
-  transition: 0.5s;
-}
-
-article p img:hover, figure img:hover {
-    border-radius: 20px;
-    padding: 20px;
-    box-shadow: rgba(0, 0, 0, 0.05) 0px 6px 24px 0px, rgba(0, 0, 0, 0.08) 0px 0px 0px 5px;
-    transition: 0.5s;
-  }
-
-p:has(img) {
-  text-align: center;
-}
-
-article h2:first-of-type {
-  margin: 0.6em 0 0 0;
-  padding-top: 1px!important;
-}
-
-.floatingchat-container-wrap, .floatingchat-donate-button { 
-  left:unset!important;
-  right: 16px!important; 
-}
-.floating-chat-kofi-popup-iframe , .kfds-lyt-row-f-start{
-  left:unset!important;
-  right: 16px!important;
-}
-
-h3 {
-  font-size: 1.5em;
-}
-
-h4 {
-  font-size: 1.4em;
-}
-
-h5 {
-  font-size: 1.3em;
-}
-
-h6 {
-  font-size: 1.2em;
-}
-
-p,
-ul,
-ol {
-  font-size: 1.3rem;
-  line-height: 1.75em;
-  margin: 1.2em 0;
-}
-
-ol,
-ul {
-  padding-left: 2rem;
-  -webkit-padding-start: 5%;
-  -webkit-padding-end: 5%;
-}
-
-li {
-  margin: 1rem 0;
-}
-
-li p {
-  margin-bottom: 0.5rem;
-  margin-top: 0.5rem;
-}
-
-a {
-  color: inherit;
-  transition: color linear 0.15s;
-}
-
-a:hover {
-  /* color: var(--primary-color); */
-  color: var(--emp-hover);
-}
-
-p a {
-  text-decoration: none;
-  box-shadow: inset 0 -0.12em 0 var(--primary-color);
-  -webkit-transition: box-shadow 0.2s ease-in-out, color 0.2s ease-in-out;
-  transition: box-shadow 0.2s ease-in-out, color 0.2s ease-in-out;
-}
-
-p a:hover {
-  box-shadow: inset 0 -1.5em 0 var(--primary-color);
-  color: #fff;
-}
-
-img {
-  max-width: 100%;
-  height: auto;
-}
-
-#kofi-gif {
-  margin-bottom: -20px;
-}
-
-hr {
-  padding: 0;
-  border: 0;
-  height: 10px;
-  margin: 40px auto;
-  background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg width='20' height='10'  viewBox='0 0 20 10' xmlns='http://www.w3.org/2000/svg' fill-rule='evenodd' clip-rule='evenodd' stroke-miterlimit='10'%3e%3cpath fill='none' d='M0 0h20v10H0z'/%3e%3cclipPath id='a'%3e%3cpath d='M0 0h20v10H0z'/%3e%3c/clipPath%3e%3cg clip-path='url(%23a)'%3e%3cpath d='M20 7.384c-4.999-.001-5-4.768-9.999-4.768C5 2.616 5 7.384 0 7.384' fill='none' stroke-width='3' stroke='%23548E9B'/%3e%3c/g%3e%3c/svg%3e");
-}
-
-code {
-  font-family: "SF Mono", menlo, inconsolata, monospace;
-  font-size: calc(1em - 2px);
-  color: #555;
-  padding: 0.2em 0.4em;
-  border-radius: 2px;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-
-}
-
-pre {
-  border-radius: 8px !important;
-  margin: 1.2em 0 !important;
-  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
-  padding: 1.2em;
-}
-
-pre code {
-  padding: 0;
-}
-
-blockquote {
-  border-left: 4px solid #cccccc;
-  font-size: 1.4em;
-  font-style: italic;
-  margin: 2rem 0;
-  padding-left: 2rem;
-  padding-right: 2rem;
-}
-
-blockquote p {
-  padding-bottom: 6px;
-}
-
-blockquote footer {
-  font-size: 1.1rem;
-  text-align: right;
-}
-
-figure {
-  padding: 0;
-  border: 0;
-  font-size: 100%;
-  font: inherit;
-  vertical-align: baseline;
-  -webkit-margin-start: 0;
-  -webkit-margin-end: 0;
-  margin: 0 0 3em 0;
-}
-
-table {
-  border-collapse: collapse;
-  font-family: var(--font-family-sans);
-  font-size: 1.125em;
-  margin: 2em 0;
-}
-
-th {
-  border-bottom: 2px solid #cccccc;
-  padding: 0.4em 0.8em;
-}
-
-td {
-  padding: 0.4em 0.8em;
-}
-
-.container {
-  margin: 0 auto;
-  max-width: 47em!important;
-  width: 100%;
-  background-color: var(--background-body);
-  box-shadow: #0003 0 2px 4px;
-  padding: 50px!important;
-  border-radius: 20px;
-}
-
-.content h1 {
-  font-size: 2.5em;
-  margin: 1em 0;
-}
-
-.theme-toggle {
-  display: inline-flex;
-  align-items: center;
-  height: 100%;
-  padding: 0.33em 0.67em;
-  padding-top: 8px;
-  margin-left: 10px;
-  gap: 0.6em;
-  border-radius: 99em;
-  /* background-color: var(--theme-code-inline-bg); */
-
-  background: var(--toggle-gradient);
-}
-
-.theme-toggle > label:focus-within {
-  outline: 2px solid transparent;
-  box-shadow: 0 0 0 0.08em var(--theme-accent), 0 0 0 0.12em white;
-}
-
-.theme-toggle > label {
-  color: var(--theme-code-inline-text);
-  position: relative;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  opacity: 0.5;
-  cursor: pointer;
-}
-
-.theme-toggle .checked {
-  color: var(--theme-accent);
-  opacity: 1;
-}
-
-/* Custom */
-.emp-text {
-  font-weight: bold;
-  color: var(--primary-color);
-  font-size: 1.2em;
-  transition: 0.5s;
-}
-
-.emp-text:hover {
-  color: var(--emp-hover);
-  transition: 0.5s;
-}
-
-/* .post-item {
-  padding: 10px;
-  background-color: var(--primary-color);
-  color: var(--text-main);
-  border-radius: 20px;
-} */
-
-.button {
-  /* background-color: #4caf50; */
-  border: none;
-  color: white;
-  padding: 15px 32px;
-  text-align: center;
-  text-decoration: none;
-  display: inline-block;
-  font-size: 1.5rem;
-  border-radius: 20px;
-
-  background-color: #8bc6ec;
-  /* background-image: linear-gradient(135deg,#007dd7 0%,#6661ff 100%); */
-  background-image: linear-gradient(195deg, #6661ff 0%, #da5cca 100%);
-  transition: 0.5s;
-}
-
-.button:hover {
-  /* filter: drop-shadow(1px 2px 2px grey); */
-  /* background-image: linear-gradient(195deg, #6661ff 0%, #f583e6 100%); */
-  /* filter: hue-rotate(334deg); */
-  filter: drop-shadow(0px 8px 4px #bfbfbf);
-  transition: 0.5s;
-}
-
-.button a {
-  text-decoration: none;
-  transition: 0.5s;
-}
-
-.home-copy button:hover {
-  /* filter: drop-shadow(1px 2px 2px grey); */
-  transition: 0.5s;
-}
-
-.button a:hover {
-  /* font-size: 1.75rem; */
-  color: white;
-  
-  transition: 1.5s;
-}
-
-
-.hero-image {
-  width: 100%;
-  max-width: 550px;
-  margin-bottom: 1em;
-  border-radius: 30px;
-  transition: 0.5s;
-}
-
-.hero-image:hover {
-  box-shadow: 5px 10px 1px 2px var(--img-hover);
-  transition: 0.5s;
-}
-
-input[name="theme-toggle"] {
-  position: absolute;
-  opacity: 0;
-  top: 0;
-  right: 0;
+/* =========================================
+   Animated Wave Background Styles
+   ========================================= */
+.wave-background {
+  position: fixed;
   bottom: 0;
   left: 0;
+  width: 100%;
+  height: 100vh;
   z-index: -1;
+  overflow: hidden;
+  pointer-events: none; 
 }
 
-@media (max-width: 1020px) {
-  h1 {
-    font-size: 3em;
-  }
-
-  .content h1 {
-    font-size: 2.4em;
-  }
+.wave-background svg {
+  position: absolute;
+  bottom: -5px; 
+  left: 50%;
+  transform: translateX(-50%);
+  width: 110%; 
+  height: auto;
+  display: block;
 }
 
-@media (max-width: 480px) {
-  body {
-    font-size: 14px;
-  }
+.wave-layer-1 { animation: wave-motion 14s ease-in-out infinite alternate; transform-origin: bottom; }
+.wave-layer-2 { animation: wave-motion 18s ease-in-out infinite alternate-reverse; transform-origin: bottom; }
+.wave-layer-3 { animation: wave-motion 12s ease-in-out infinite alternate; transform-origin: bottom; }
+.wave-layer-4 { animation: wave-motion 16s ease-in-out infinite alternate-reverse; transform-origin: bottom; }
 
-  p,
-  ul,
-  ol {
-    font-size: 1.2rem;
-    margin: 1em 0;
-  }
+@keyframes wave-motion {
+  0% { transform: translateX(-2%) translateY(1%); }
+  100% { transform: translateX(2%) translateY(-1%); }
 }
+
+/* Responsive background sizing applied to the SVG container instead of the body */
+@media only screen and (max-width: 1120px) { .wave-background svg { width: 210%; } }
+@media only screen and (max-width: 900px) { .wave-background svg { width: 230%; } }
+@media only screen and (max-width: 800px) { .wave-background svg { width: 250%; } }
+@media only screen and (max-width: 700px) { .wave-background svg { width: 260%; } }
+@media only screen and (max-width: 600px) { .wave-background svg { width: 310%; } }
+@media only screen and (max-width: 500px) { .wave-background svg { width: 360%; } }
+@media only screen and (max-width: 400px) { .wave-background svg { width: 510%; } }
+
+/* ... Keep the rest of your global.css exactly the same ... */
